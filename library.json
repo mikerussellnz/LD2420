@@ -1,0 +1,20 @@
+{
+  "name": "LD2420",
+  "version": "1.0.0",
+  "repository":
+    {
+        "type": "git",
+        "url": "https://github.com/mikerussellnz/LD2420"
+    },
+  "description": "A simple library for LD2420 Radar Module",
+  "keywords": ["ld2420", "radar"],
+  "authors": [
+    {
+      "name": "Michael Russell",
+      "email": "mikerusselltw@gmail.com"
+    }
+  ],
+  "frameworks": ["Arduino"],
+  "platforms": ["*"]
+}
+
